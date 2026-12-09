@@ -1,20 +1,20 @@
 {
-  "name": "aws_solutions_constructs_aws_fargate_stepfunctions",
-  "package": "aws-solutions-constructs.aws-fargate-stepfunctions",
-  "version": "1.0.0",
-  "title": "مكتبة aws_solutions_constructs_aws_fargate_stepfunctions — مكتبة aws_solutions_constructs للغة APL للغة APL",
-  "description": "مكتبة aws_solutions_constructs للغة APL. كلمات عربية للغة APL تلف حزمة aws_solutions_constructs.",
-  "entry": "aws_solutions_constructs_aws_fargate_stepfunctions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aws-solutions-constructs.aws-fargate-stepfunctions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aws_solutions_constructs_aws_fargate_stepfunctions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aws_solutions_constructs_aws_fargate_stepfunctions"
+ "name": "aws_solutions_constructs_aws_fargate_stepfunctions",
+ "package": "aws-solutions-constructs.aws-fargate-stepfunctions",
+ "version": "1.0.0",
+ "title": "مكتبة aws_solutions_constructs_aws_fargate_stepfunctions للغة APL",
+ "description": "مكتبة aws_solutions_constructs للغة APL. كلمات عربية للغة APL تلف حزمة aws_solutions_constructs.",
+ "entry": "aws_solutions_constructs_aws_fargate_stepfunctions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aws-solutions-constructs.aws-fargate-stepfunctions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aws_solutions_constructs_aws_fargate_stepfunctions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aws_solutions_constructs_aws_fargate_stepfunctions"
 }
